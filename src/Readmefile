@@ -1,0 +1,73 @@
+
+Manager task management system 
+===============================
+
+Manager Login • User Login • Task Assignment • Task Status Update
+
+Objective
+=========
+This is a simple React-based task management application with separate login pages for Manager and User, 
+persistent task storage using localStorage, and support for task creation (manager) and task status updates (user).
+
+🚀 Features
+
+👨‍💼 Manager
+=========================
+
+Login using Manager Login page
+
+Add tasks with:
+---------------
+Title
+
+Description
+
+Assignee email
+
+View all tasks
+
+Delete tasks
+
+Logout → redirected to Manager Login page
+
+👤 User
+========================
+
+Login using User Login page
+
+View tasks assigned only to the logged-in user
+
+Update task status:
+------------------
+todo
+
+in-progress
+
+done
+
+Logout → redirected to User Login page
+
+🧠 Data Storage
+
+All tasks and user sessions are stored inside localStorage:
+
+ctm_user → stores logged-in user info
+
+ctm_tasks → stores list of tasks
+
+📁 Project Folder Structure
+src/
+ ├── main.jsx
+ ├── App.jsx
+ ├── index.css
+ │── ManagerLogin.jsx
+ │── UserLogin.jsx
+ │── ManagerPage.jsx
+ │── UserPage.jsx
+
+🛠️ Installation & Setup
+1️⃣ Install Node.js
+
+Make sure Node.js (v16+) is installed:
+https://nodejs.org/
+
