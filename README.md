@@ -50,12 +50,7 @@ This creates the SQLite database with sample users and tasks:
 
 ### 3. Start the Application
 
-#### Option A: Start both frontend and backend together
-```bash
-npm run dev:full
-```
-
-#### Option B: Start separately
+#### Option : Start both frontend and backend 
 ```bash
 # Terminal 1 - Backend server
 npm run server
@@ -110,3 +105,6 @@ The application uses:
 - CORS enabled for frontend-backend communication
 - Password hashing with bcryptjs
 - Input validation and error handling
+
+## Demo video
+https://drive.google.com/file/d/18m0wIsG-vj4O3NjsDf4zETfdujrfSYP6/view?usp=sharing
