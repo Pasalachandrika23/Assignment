@@ -2,7 +2,7 @@ import express from 'express';
 import cors from 'cors';
 import bcrypt from 'bcryptjs';
 import jwt from 'jsonwebtoken';
-import { initializeDatabase, dbHelpers } from './database.js';
+import { initializeDatabase, dbHelpers, db } from './database.js';
 
 const app = express();
 const PORT = process.env.PORT || 5000;
@@ -122,6 +122,28 @@ app.post('/api/auth/login', async (req, res) => {
   } catch (error) {
     console.error('Login error:', error);
     res.status(500).json({ error: 'Internal server error' });
+  }
+});
+
+// Get all users (for manager to assign tasks)
+app.get('/api/users', authenticateToken, async (req, res) => {
+  try {
+    // Only managers can view all users
+    if (req.user.role !== 'manager') {
+      return res.status(403).json({ error: 'Only managers can view users' });
+    }
+
+    const users = await new Promise((resolve, reject) => {
+      db.all('SELECT id, email, role FROM users WHERE role = ? ORDER BY email', ['user'], (err, rows) => {
+        if (err) reject(err);
+        else resolve(rows);
+      });
+    });
+
+    res.json({ users });
+  } catch (error) {
+    console.error('Error fetching users:', error);
+    res.status(500).json({ error: 'Failed to fetch users' });
   }
 });
 

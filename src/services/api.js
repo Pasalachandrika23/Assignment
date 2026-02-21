@@ -100,6 +100,10 @@ class ApiService {
     return await this.request('/tasks');
   }
 
+  async getUsers() {
+    return await this.request('/users');
+  }
+
   async createTask(title, description, assignee) {
     return await this.request('/tasks', {
       method: 'POST',

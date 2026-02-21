@@ -50,7 +50,11 @@ This creates the SQLite database with sample users and tasks:
 
 ### 3. Start the Application
 
+<<<<<<< HEAD
 #### Option : Start both frontend and backend 
+=======
+#### Start both frontend and backend 
+>>>>>>> 5cbff5b (Updated project files after optimization)
 ```bash
 # Terminal 1 - Backend server
 npm run server
@@ -106,5 +110,11 @@ The application uses:
 - Password hashing with bcryptjs
 - Input validation and error handling
 
+<<<<<<< HEAD
 ## Demo video
+=======
+
+# Demo video
+
+>>>>>>> 5cbff5b (Updated project files after optimization)
 https://drive.google.com/file/d/18m0wIsG-vj4O3NjsDf4zETfdujrfSYP6/view?usp=sharing

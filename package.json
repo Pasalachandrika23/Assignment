@@ -11,6 +11,8 @@
     "server": "node server/server.js",
     "seed": "node server/seed.js",
     "view-data": "node server/view-data.js",
+    "clear-db": "node server/clear-database.js",
+    "reset-db": "npm run clear-db && npm run seed",
     "dev:full": "concurrently \"npm run server\" \"npm run dev\""
   },
   "dependencies": {
@@ -21,6 +23,7 @@
     "jsonwebtoken": "^9.0.3",
     "react": "^19.2.0",
     "react-dom": "^19.2.0",
+    "react-icons": "^5.5.0",
     "react-router-dom": "^7.10.1",
     "sqlite3": "^5.1.7",
     "tailwindcss": "^4.1.17"
